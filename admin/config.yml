@@ -26,3 +26,4 @@ collections:
               - { label: "Category", name: "category", widget: "select", options: ["Gallery", "Animation", "Design"] }
               - { label: "Thumbnail or picture (optional for videos)", name: "image", widget: "image", required: false }
               - { label: "Video link (YouTube or Vimeo, optional)", name: "video", widget: "string", required: false, hint: "Paste the video's web address. The video must be Public or Unlisted." }
+              - { label: "Description (optional)", name: "description", widget: "text", required: false, hint: "Tell visitors about this piece. What it is, the tools you used, the story behind it. A blank line starts a new paragraph." }
