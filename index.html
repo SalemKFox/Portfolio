@@ -419,7 +419,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
   * { transition: none !important; animation: none !important; }
 }
 
-/* ---------- real images (from the admin panel) ---------- */
+/* ---------- real images and videos (from the admin panel) ---------- */
 .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .lb-card { width: auto; max-width: min(900px, calc(100vw - 32px)); aspect-ratio: auto; display: block; background: var(--panel-solid); }
 .lb-card img { display: block; max-width: min(900px, calc(100vw - 34px)); max-height: calc(100vh - 210px); min-width: min(420px, calc(100vw - 34px)); object-fit: contain; margin-inline: auto; }
@@ -432,6 +432,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
 .lb-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .lb-video.is-link { aspect-ratio: auto; padding: 36px 20px; display: grid; place-items: center; text-align: center; background: var(--panel-solid); }
 .lb-video.is-link a { color: var(--moon); font-weight: 700; }
+/* descriptions: the focus view scrolls when the text is long */
+.lightbox { display: flex; overflow-y: auto; overscroll-behavior: contain; backdrop-filter: none; background: rgba(5, 8, 20, 0.94); }
+.lb-card { margin: auto; flex: none; }
+.lb-close { position: fixed; }
+.lb-desc { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink); font-size: 0.95rem; line-height: 1.65; white-space: pre-line; max-width: 68ch; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -459,7 +464,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
     </aside>
     <section class="box content" aria-live="polite">
       <h2 id="content-title">All work</h2>
-      <p class="sub" id="content-sub">Everything all in one place!</p>
+      <p class="sub" id="content-sub">Placeholder pictures for now. Real art goes here later.</p>
       <div class="grid" id="grid"></div>
     </section>
   </div>
@@ -538,7 +543,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
   <button type="button" class="lb-close" id="lb-close" aria-label="Close">&times;</button>
   <figure class="lb-card" id="lb-card">
     <img id="lb-img" alt=""><div class="lb-video" id="lb-video" hidden></div>
-    <figcaption><b id="lb-title"></b><span id="lb-cat"></span></figcaption>
+    <figcaption><b id="lb-title"></b><span id="lb-cat"></span><p class="lb-desc" id="lb-desc" hidden></p></figcaption>
   </figure>
 </div>
 
@@ -648,6 +653,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
   var lbImg = document.getElementById('lb-img');
   var lbTitle = document.getElementById('lb-title');
   var lbCat = document.getElementById('lb-cat');
+  var lbDesc = document.getElementById('lb-desc');
   var lbVideo = document.getElementById('lb-video');
   var lbClose = document.getElementById('lb-close');
   var lastTile = null;
@@ -686,7 +692,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
     }
     lbTitle.textContent = w.t;
     lbCat.textContent = w.c;
+    lbDesc.textContent = w.desc;
+    lbDesc.hidden = !w.desc;
     lb.hidden = false;
+    lb.scrollTop = 0;
     document.body.style.overflow = 'hidden';
     lbClose.focus();
   }
@@ -783,7 +792,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--moon); outline-
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       work = (data.items || []).filter(function (it) { return it && it.title && (it.image || it.video); }).map(function (it) {
-        return { t: String(it.title), c: String(it.category || ''), image: it.image ? String(it.image) : '', video: parseVideo(it.video) };
+        return {
+          t: String(it.title),
+          c: String(it.category || ''),
+          image: it.image ? String(it.image) : '',
+          video: parseVideo(it.video),
+          desc: it.description ? String(it.description).trim() : ''
+        };
       });
       renderGallery();
     })
