@@ -2,7 +2,7 @@
   "items": [
     {
       "category": "Animation",
-      "title": "DustDevil ",
+      "title": "DustDevil",
       "image": "",
       "video": "https://www.youtube.com/watch?v=gpVqtz9sRT0",
       "description": "A 2016 short animation for a school project, animated in Toon Boom Harmony. We were given an assignment by our professor, to create a small animation, starting from concept, color grading, animation tests, and eventually the finished short. In this class we were given the tools to learn about animation production. Y'know stuff like composition, 3D animation techniques, just about everything preproduction related. Here you see the finished result, entirely by me. Concept, character, designs, all done by me."
@@ -10,7 +10,8 @@
     {
       "category": "Design",
       "title": "Armanzo Beans LogoV1",
-      "image": "/uploads/beans-logo.png"
+      "image": "/uploads/beans-logo.png",
+      "description": "Test Description\n"
     },
     {
       "title": "Armanzo Beans V2",
