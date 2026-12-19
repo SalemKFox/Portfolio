@@ -8,6 +8,12 @@
       "description": "A 2016 short animation for a school project, animated in Toon Boom Harmony. We were given an assignment by our professor, to create a small animation, starting from concept, color grading, animation tests, and eventually the finished short. In this class we were given the tools to learn about animation production. Y'know stuff like composition, 3D animation techniques, just about everything preproduction related. Here you see the finished result, entirely by me. Concept, character, designs, all done by me."
     },
     {
+      "image": "/uploads/beans-logo-all.png",
+      "title": "Armanzo Beans Logo",
+      "category": "Design",
+      "description": "So back in 2024, during my time in the Navy. A chief came up to me wanting me to design a logo for him for his coffee business.  After some time, These were all the logos I could come up with. Eventually we settled on one and he would later use it for his wares.\nThe idea was to shoot for a graffiti style logo and a little mascot character depicting his younger self. It was a rather fun project, and would later be the start of my path down graphic design."
+    },
+    {
       "category": "Design",
       "title": "Armanzo Beans Logo V.1",
       "image": "/uploads/beans-logo.png",
@@ -59,6 +65,12 @@
       "category": "Gallery"
     },
     {
+      "title": "Hassy Tshirts",
+      "category": "Design",
+      "image": "/uploads/hassy-merch.png",
+      "description": "So I decided to start seeing how my logo would probably look on T-shirts. In this wor;d, Hassy caught on so much, you would even start to see merch and advertisements and such."
+    },
+    {
       "title": "Hassy Logo (fanmade)",
       "category": "Design",
       "image": "/uploads/hassy-logo-design.png"
@@ -69,24 +81,34 @@
       "image": "/uploads/hassy-flavors.png"
     },
     {
+      "title": "Hassy Can Designs",
+      "category": "Design",
+      "description": "I wanted to design a new can for Hassy. The original looks very similar to Red Bull, so I tried to design a look based similar to that. Even went through multiple designs. ",
+      "image": "/uploads/hassy-can-designs-all.png"
+    },
+    {
       "category": "Gallery",
       "title": "Point Blank Grindhouse EP",
-      "image": "/uploads/pointblankgrindhouselogo.png"
+      "image": "/uploads/pointblankgrindhouselogo.png",
+      "description": "Back in 2020 I had a small business on Fiverr. I was commissioned to do a couple artworks for Point Blank Records."
     },
     {
       "category": "Gallery",
       "image": "/uploads/pointblankmonitor.png",
-      "title": "Point Blank Terminal EP"
+      "title": "Point Blank Terminal EP",
+      "description": "Back in 2020 I had a small business on Fiverr. I was commissioned to do a couple artworks for Point Blank Records."
     },
     {
       "category": "Gallery",
       "title": "Point Blank Saviours",
-      "image": "/uploads/ecwodl5wkaek8py.jpg"
+      "image": "/uploads/ecwodl5wkaek8py.jpg",
+      "description": "Back in 2020 I had a small business on Fiverr. I was commissioned to do a couple artworks for Point Blank Records."
     },
     {
       "image": "/uploads/705753_salemkfox_the-first-encounter.png",
       "title": "Concept Art: The First Encounter",
-      "category": "Gallery"
+      "category": "Gallery",
+      "description": "This in canvas particular was a made to achieve a couple of things:\n1. Further develop my style\n2. Practice drawing landscapes\n3. Ultimately just a concept art for my webcomic"
     },
     {
       "title": "Character Concept: Nutty",
@@ -102,18 +124,6 @@
       "title": "Inktober 2020 : Flowers",
       "category": "Gallery",
       "image": "/uploads/ef0gzjoxoayvkz2-1.png"
-    },
-    {
-      "title": "Hassy Tshirts",
-      "category": "Design",
-      "image": "/uploads/hassy-merch.png",
-      "description": "So I decided to start seeing how my logo would probably look on T-shirts. In this wor;d, Hassy caught on so much, you would even start to see merch and advertisements and such."
-    },
-    {
-      "title": "Hassy Can Designs",
-      "category": "Design",
-      "description": "I wanted to design a new can for Hassy. The original looks very similar to Red Bull, so I tried to design a look based similar to that. Even went through multiple designs. ",
-      "image": "/uploads/hassy-can-designs-all.png"
     }
   ]
 }
