@@ -30,6 +30,11 @@
       "image": "/uploads/armanzo-beans.jpeg"
     },
     {
+      "image": "/uploads/ann-cover.png",
+      "title": "Assassinnation Nation Cover",
+      "category": "Gallery"
+    },
+    {
       "category": "Gallery",
       "title": "Character Profile: Fox",
       "image": "/uploads/skfdesc.png"
@@ -45,9 +50,16 @@
       "category": "Gallery"
     },
     {
+      "image": "/uploads/705753_salemkfox_the-first-encounter.png",
+      "title": "Concept Art: The First Encounter",
+      "category": "Gallery",
+      "description": "This in canvas particular was a made to achieve a couple of things:\n1. Further develop my style\n2. Practice drawing landscapes\n3. Ultimately just a concept art for my webcomic"
+    },
+    {
       "title": "Avatar Reanimated Panning Shot",
       "category": "Gallery",
-      "image": "/uploads/pan-shot.png"
+      "image": "/uploads/pan-shot.png",
+      "description": "I've recently had the chance to work on the ATLA reanimation project! It's a reanimation of the first two episodes done entirely by fans of the show. Part of my shot was this panning illustration you see here. IMO It looks way too good to just rot in my computer."
     },
     {
       "title": "Character Concept: Skye",
@@ -60,11 +72,6 @@
       "image": "/uploads/ej_9mfhxyaev2us.jpg"
     },
     {
-      "image": "/uploads/ann-cover.png",
-      "title": "Assassinnation Nation Cover",
-      "category": "Gallery"
-    },
-    {
       "title": "Hassy Tshirts",
       "category": "Design",
       "image": "/uploads/hassy-merch.png",
@@ -73,7 +80,8 @@
     {
       "title": "Hassy Logo (fanmade)",
       "category": "Design",
-      "image": "/uploads/hassy-logo-design.png"
+      "image": "/uploads/hassy-logo-design.png",
+      "description": "Here I wanted to try to redesign the logo for Hassy. A health drink item from the niche title, Blue Stinger.\nI figure seeing as how it was all over the place and visually very similar to Red Bull, I'd lean into that and give it more of a rebrand. Instead of a health drink, it rebrands itself into Hassy Energy."
     },
     {
       "title": "Hassy Variants (fanmade)",
@@ -105,10 +113,10 @@
       "description": "Back in 2020 I had a small business on Fiverr. I was commissioned to do a couple artworks for Point Blank Records."
     },
     {
-      "image": "/uploads/705753_salemkfox_the-first-encounter.png",
-      "title": "Concept Art: The First Encounter",
+      "image": "/uploads/point_blank_3.png",
+      "title": "Point Blank Records",
       "category": "Gallery",
-      "description": "This in canvas particular was a made to achieve a couple of things:\n1. Further develop my style\n2. Practice drawing landscapes\n3. Ultimately just a concept art for my webcomic"
+      "description": "Back in 2020 I had a small business on Fiverr. I was commissioned to do a couple artworks for Point Blank Records."
     },
     {
       "title": "Character Concept: Nutty",
@@ -116,14 +124,15 @@
       "image": "/uploads/erz6irmwkaa0un_-1.jpeg"
     },
     {
-      "image": "/uploads/point_blank_3.png",
-      "title": "Point Blank Records",
-      "category": "Gallery"
-    },
-    {
       "title": "Inktober 2020 : Flowers",
       "category": "Gallery",
       "image": "/uploads/ef0gzjoxoayvkz2-1.png"
+    },
+    {
+      "title": "No Straight Roads Poster",
+      "category": "Gallery",
+      "image": "/uploads/salemkfox-07081995.png",
+      "description": "Metronomik posted a call for all artists to do fan art for the game No Straight Roads. They would choose and add them into the game as posters that can be found and equipped as the design for the main character's guitar case. Here you see is the one that I've made.\nUnfortunately I didn't have enough time to finish it. I wanted to add more characters."
     }
   ]
 }
